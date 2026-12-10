@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aulia Nurron — Junior Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Oswald:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- A. NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav-row">
+      <a href="#home" class="brand">AULIA NURRON</a>
+
+      <nav class="nav-menu" aria-label="Navigasi utama">
+        <a href="#home" class="nav-item active">HOME</a>
+        <a href="#about" class="nav-item">ABOUT</a>
+        <a href="#skills" class="nav-item">SKILLS</a>
+        <a href="#projects" class="nav-item">PROJECTS</a>
+        <a href="#contact" class="nav-item">CONTACT</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-switch"
+          id="themeToggle"
+          aria-label="Ganti mode terang atau gelap"
+        >
+          <span id="themeLabel">Dark</span>
+        </button>
+
+        <button
+          type="button"
+          class="burger"
+          id="burgerBtn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="drawer" id="mobileDrawer">
+      <a href="#home" class="drawer-link">Home</a>
+      <a href="#about" class="drawer-link">About</a>
+      <a href="#skills" class="drawer-link">Skills</a>
+      <a href="#projects" class="drawer-link">Projects</a>
+      <a href="#contact" class="drawer-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- B. HERO SECTION -->
+    <section id="home" class="hero-poster">
+      <div class="wrap hero-stage">
+        <p class="hero-kicker">HELLO, I'M AULIA • JUNIOR WEB DEVELOPER • XII PPLG</p>
+
+        <div class="display-stack" aria-hidden="true">
+          <span class="script-overlay">aulia's</span>
+          <span class="sub-display">JUNIOR WEB DEVELOPER</span>
+          <h1 class="giant-word">PORTFOLIO</h1>
+        </div>
+
+        <figure class="hero-cutout">
+          <img
+            src="P.ME.jpeg"
+            alt="Aulia Nurron Fiqolbi Ependi"
+          />
+        </figure>
+
+        <div class="hero-bottom-bar">
+          <div class="hero-blurb">
+            <p class="hero-main-line">
+              Building Digital Experiences Through Code &amp; Creativity.
+            </p>
+            <p class="hero-sub-line">
+              “Turning Ideas Into Digital Experiences.” — Aulia Nurron Fiqolbi Ependi
+            </p>
+          </div>
+
+          <div class="hero-actions-group">
+            <a href="#projects" class="hero-btn solid">Explore My Projects</a>
+            <a href="#contact" class="hero-btn ghost">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. ABOUT ME — "WHO AM I" -->
+    <section id="about" class="who-section">
+      <div class="wrap">
+        <div class="who-panel">
+          <div class="who-left">
+            <h2 class="who-title">WHO AM I</h2>
+
+            <p class="who-text">
+              I'm <strong>Aulia Nurron Fiqolbi Ependi</strong>, a Grade XII
+              student majoring in Software and Game Development
+              (<strong>PPLG</strong>) at
+              <strong>Pesantren Bisnis SMK Skill Village Islamic School</strong>.
+
+              I have over <strong>15 months of hands-on experience in finance</strong>,
+              from September 2025 to December 2026, managing financial records,
+              tracking income and expenses, preparing financial reports, and
+              supporting business operations.
+
+              Beyond finance, I'm also passionate about
+              <strong>Web Development</strong>. I enjoy building modern, responsive,
+              and user-friendly websites using HTML, CSS, JavaScript, Bootstrap,
+              PHP, and Laravel.
+            </p>
+
+            <p class="who-text">
+              Combining financial experience with technical skills allows me
+              to understand business needs while creating meaningful digital solutions.
+              I'm always eager to learn, explore new technologies, and grow
+              through every experience.
+            </p>
+
+            <div class="who-stats">
+              <div class="stat-box">
+                <strong>15+</strong>
+                <span>Months Finance Experience</span>
+              </div>
+              <div class="stat-box">
+                <strong>FS &amp; ACC</strong>
+                <span>Web Development &amp; Accounting</span>
+              </div>
+              <div class="stat-box">
+                <strong>XII</strong>
+                <span>PPLG Student</span>
+              </div>
+            </div>
+
+            <div class="who-strip">
+              <span>Aulia Nurron Fiqolbi Ependi</span>
+              <span>•</span>
+              <span>Junior Web Developer</span>
+              <span>•</span>
+              <span>Front-End &amp; Laravel</span>
+            </div>
+
+            <a
+              href="portofolio auliaa.pdf"
+              class="hero-btn solid"
+              style="margin-top: 1.25rem; color: #34313a;"
+              download="CV-Aulia-Nurron.pdf"
+            >
+              ⬇ Download CV
+            </a>
+          </div>
+
+          <figure class="who-right">
+            <div class="who-photo-wrap">
+              <img
+                src="P.ME.jpeg"
+                alt="Aulia Nurron — About Portrait"
+              />
+              <span class="script-note">get to know me</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. SKILLS & TECHNOLOGIES -->
+    <section id="skills" class="band">
+      <div class="wrap">
+        <div class="band-head skills-head">
+          <div class="head-left">
+            <span class="band-num">03</span>
+            <div>
+              <p class="eyebrow">CAPABILITIES</p>
+              <h2 class="band-title">Skills &amp; Technologies.</h2>
+            </div>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter kategori skill">
+            <button type="button" class="filter-chip is-active" data-filter="all">All</button>
+            <button type="button" class="filter-chip" data-filter="front-end">UI/UX DESIGNER</button>
+            <button type="button" class="filter-chip" data-filter="back-end">FULL STACK</button>
+            <button type="button" class="filter-chip" data-filter="tools">ACCOUNTING &amp; Tools</button>
+          </div>
+        </div>
+
+        <div class="skills-rows">
+          <div class="skill-row" data-group="front-end">
+            <div class="skill-cat">
+              <span class="cat-code">DESIGN</span>
+              <h3>UI/UX</h3>
+            </div>
+            <p class="skill-note">
+              Express your ideas, creativity, and imagination by becoming a UI/UX designer
+            </p>
+            <ul class="skill-list">
+              <li>Figma</li>
+              <li>Pinterest</li>
+            </ul>
+          </div>
+
+          <div class="skill-row" data-group="back-end">
+            <div class="skill-cat">
+              <span class="cat-code">FS</span>
+              <h3>FULL STACK</h3>
+            </div>
+            <p class="skill-note">
+              Developing a system from the ground up—from the design, front-end, and back-end to creating a structured and secure database
+            </p>
+            <ul class="skill-list">
+              <li>PHP</li>
+              <li>Laravel</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Figma</li>
+              <li>MYSQL</li>
+              <li>Bootstrap</li>
+            </ul>
+          </div>
+
+          <div class="skill-row" data-group="tools">
+            <div class="skill-cat">
+              <span class="cat-code">ACC</span>
+              <h3>ACCOUNTING &amp; TOOLS</h3>
+            </div>
+            <p class="skill-note">
+              Manage monthly financial data for real-world businesses in the livestock, agriculture, retail, and laundry industries
+            </p>
+            <ul class="skill-list">
+              <li>Excel</li>
+              <li>GitHub</li>
+              <li>Figma</li>
+              <li>VS Code</li>
+              <li>Canva</li>
+              <li>Word</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. PROJECTS -->
+    <section id="projects" class="band projects-section">
+      <div class="wrap">
+
+        <div class="projects-heading">
+          <div>
+            <span class="band-num">04</span>
+            <p class="eyebrow">MY SELECTED WORK</p>
+            <h2 class="band-title">Things I've Built.</h2>
+            <p class="projects-subtitle">
+              A collection of ideas, experiments, and digital experiences.
+            </p>
+          </div>
+          <span class="project-count">03 PROJECTS</span>
+        </div>
+
+        <div class="project-list">
+
+          <!-- PROJECT 01 -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="P.PROJECT1.jpeg" alt="WEB SKILLAGE VENTURES">
+              <span class="preview-label">01 / UI/UX</span>
+            </div>
+
+            <div class="project-info">
+              <span class="project-category">UI/UX DESIGNER</span>
+              <h3>WEB SKILLAGE VENTURES</h3>
+              <p>
+                Aplikasi web untuk membantu pesantren untuk memasarkan produk dan jasa yang dimiliki oleh santri skill village
+              </p>
+              <div class="project-tech">
+                <span>Figma</span>
+                <span>Pinterest</span>
+              </div>
+              <a href="#projects" class="project-link proj-open" data-idx="0">
+                Explore Project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="P.PROJECT2.jpeg" alt="PROJECT MANDIRI">
+              <span class="preview-label">02 / DESIGN</span>
+            </div>
+
+            <div class="project-info">
+              <span class="project-category">UI/UX DESIGNER</span>
+              <h3>PROJECT MANDIRI</h3>
+              <p>
+                Desain yang dibuat dengan tujuan mengembangkan skill desain yang dimiliki, project mandiri ini dibuat pada masa saya berada di kelas 10.
+              </p>
+              <div class="project-tech">
+                <span>Figma</span>
+                <span>Pinterest</span>
+                <span>Youtube</span>
+              </div>
+              <a href="#projects" class="project-link proj-open" data-idx="1">
+                Explore Project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 -->
+          <article class="project-card">
+            <div class="project-preview">
+              <img src="P.PROJECT3.jpeg" alt="Laporan Keuangan Bisnis Peternakan">
+              <span class="preview-label">03 / FINANCE</span>
+            </div>
+
+            <div class="project-info">
+              <span class="project-category">LAP KEUANGAN BISNIS PETERNAKAN</span>
+              <h3>LAP KEUANGAN BISNIS</h3>
+              <p>
+                In this report, I acted as a finance staff member responsible for recording and managing income, expenses, and monthly profits.
+              </p>
+              <div class="project-tech">
+                <span>Excel</span>
+              </div>
+              <a href="#projects" class="project-link proj-open" data-idx="2">
+                Explore Project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- F. CONTACT -->
+    <section id="contact" class="contact-section">
+
+      <div class="contact-heading">
+        <h2>Get In <span>Touch</span></h2>
+        <p>Let's discuss your project</p>
+      </div>
+
+      <div class="contact-layout">
+
+        <!-- LEFT: ILLUSTRATION -->
+        <div class="contact-illustration">
+          <img
+            src="P.CONTACT.jpg"
+            alt="Contact illustration"
+          />
+
+          <div class="illustration-text">
+            Let's create something amazing!
+          </div>
+        </div>
+
+        <!-- RIGHT: CONTACT FORM -->
+        <form class="msg-form" id="msgForm" novalidate>
+
+          <div class="name-fields">
+            <div class="field">
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="First Name"
+                required
+              />
+            </div>
+
+            <div class="field">
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="Last Name"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="field">
+            <input
+              type="email"
+              id="senderEmail"
+              name="senderEmail"
+              placeholder="Email Address"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <input
+              type="tel"
+              id="senderPhone"
+              name="senderPhone"
+              placeholder="Phone Number"
+            />
+          </div>
+
+          <div class="field">
+            <textarea
+              id="senderMsg"
+              name="senderMsg"
+              rows="5"
+              placeholder="Your Message"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="send-btn">
+            Send Message
+          </button>
+
+          <p class="msg-status" id="msgStatus" role="status"></p>
+
+        </form>
+
+      </div>
+
+      <!-- DIRECT CONTACT (link diisi otomatis oleh script.js) -->
+      <div class="contact-socials">
+        <a href="#" data-contact="email">Email</a>
+        <a href="#" data-contact="github">GitHub</a>
+        <a href="#" data-contact="instagram">Instagram</a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © <span id="currentYear">2026</span> Aulia Nurron Fiqolbi Ependi.
+      All Rights Reserved.
+    </p>
+  </footer>
+
+  <!-- MODAL DETAIL PROYEK -->
+  <div class="detail-backdrop" id="detailBackdrop" aria-hidden="true">
+    <div class="detail-box" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button type="button" class="detail-close" id="detailClose" aria-label="Tutup">×</button>
+      <p class="eyebrow" id="detailMeta">PROJECT</p>
+      <h3 id="detailTitle">Judul Proyek</h3>
+      <p class="detail-copy" id="detailDesc"></p>
+      <ul class="detail-points" id="detailPoints"></ul>
+      <p class="detail-stack" id="detailStack"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
